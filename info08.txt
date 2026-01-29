@@ -1,0 +1,15 @@
+minsuppc: 50
+minconf: 0.1
+input file: small.txt
+Number of items: 8742
+Number of transactions: 3056
+The length of the longest transaction: 395
+Number of frequent 1-itemsets: 396
+Number of frequent 2-itemsets: 607
+Number of frequent 3-itemsets: 175
+Number of frequent 4-itemsets: 17
+Total number of frequent itemsets: 1195
+Number of high-confidence rules: 1927
+The rule with the highest confidence: 4782 7443|1
+Time in seconds to find the frequent itemsets: 1.6309
+Time in seconds to find the confident rules: 0.0087
